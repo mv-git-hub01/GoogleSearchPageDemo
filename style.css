@@ -1,0 +1,40 @@
+body{
+	margin:150px;
+}
+img{
+	width:300px;
+	display:block;
+	margin:0 auto;
+}
+input{
+	width:400px;
+	display:block;
+	margin:0 auto;
+	
+	padding:10px 20px;
+	
+	border:1px solid #e7e7e7;
+	border-radius:20px;
+	
+	background-color:whitesmoke;
+}
+.btn{
+	margin:20px;
+	padding:8px 20px;
+	border:0px solid #e7e7e7;
+	border-radius:6px;
+	font-size:15px;
+}
+.btn-wrap{
+	display:flex;
+	justify-content:center;
+}
+.btn:hover{
+	background-color:#e7e7e7;
+}
+input:hover{
+	background-color:#e7e7e7;
+}
+input:focus{
+	outline:none;
+}
